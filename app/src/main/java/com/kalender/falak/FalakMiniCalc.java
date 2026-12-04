@@ -167,7 +167,7 @@ public class FalakMiniCalc {
     public static String shortenMasehi(String masehiStr) {
         if (masehiStr == null) return "";
         // Remove trailing 4-digit year so "Jum'at Wage, 4 Des • 24 Jum. Akhirah 1448 H" fits crisply
-        return masehiStr.replaceAll("\s+\d{4}(\s+M)?$", "").trim();
+        return masehiStr.replaceAll("\\s+\\d{4}(\\s+M)?$", "").trim();
     }
 
     public static String shortenHijri(String hijriStr) {
