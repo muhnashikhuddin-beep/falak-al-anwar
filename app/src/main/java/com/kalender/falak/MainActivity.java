@@ -224,7 +224,7 @@ public class MainActivity extends Activity {
 
     private static String cleanAdmin(String raw) {
         if (raw == null) return "";
-        return raw.replaceFirst("(?i)^(Desa|Kelurahan|Kel\.|Ds\.|Kecamatan|Kec\.|Kabupaten|Kab\.)\s+", "").trim();
+        return raw.replaceFirst("(?i)^(Desa|Kelurahan|Kel\\.|Ds\\.|Kecamatan|Kec\\.|Kabupaten|Kab\\.)\\s+", "").trim();
     }
 
     public static class WebAppBridge {
